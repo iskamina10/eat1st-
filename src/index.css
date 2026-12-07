@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #244b35;
+  --color-forest-700: #1c3b2a;
+  --color-moss: #416b4d;
+  --color-sage: #e8efe7;
+  --color-sage-200: #d6e2d4;
+  --color-canvas: #f7f8f5;
+  --color-ink: #252b27;
+  --color-mute: #6b756d;
+  --color-line: #e2e6df;
+  --font-sans: "Inter", "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+:focus-visible { outline: 2px solid var(--color-moss); outline-offset: 2px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+@keyframes fl-fade-up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes fl-pop { from { opacity: 0; transform: scale(.97); } to { opacity: 1; transform: none; } }
+.fl-fade-up { animation: fl-fade-up .25s ease-out both; }
+.fl-pop { animation: fl-pop .18s ease-out both; }

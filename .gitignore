@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-offline
+dist-mock
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
